@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="PathoConnect – Book pathology tests at the best price. We compare trusted labs and arrange tests at the most affordable rates near you." />
+  <meta name="keywords" content="pathology test booking, blood test, lab test, affordable diagnostics, India" />
+  <title>PathoConnect – Pathology Tests at the Best Price</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== SCROLL TO TOP BUTTON ===== -->
+  <button id="scrollTopBtn" aria-label="Scroll to top"><i class="fa-solid fa-chevron-up"></i></button>
+
+  <!-- ===== FLOATING WHATSAPP BUTTON ===== -->
+  <a href="https://wa.me/919999999999" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+    <span class="wa-tooltip">Chat with us</span>
+  </a>
+
+  <!-- ===== NAVBAR ===== -->
+  <header id="navbar">
+    <nav class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-icon"><i class="fa-solid fa-flask-vial"></i></span>
+        <span>Patho<strong>Connect</strong></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#labs">Labs</a></li>
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#book">Book Test</a></li>
+        <li><a href="#why-us">Why Us</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="darkToggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+          <i class="fa-solid fa-moon" id="darkIcon"></i>
+        </button>
+        <a href="#book" class="btn-primary nav-cta">Book Now</a>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section id="hero">
+    <div class="hero-bg">
+      <div class="hero-blob blob1"></div>
+      <div class="hero-blob blob2"></div>
+      <div class="hero-blob blob3"></div>
+      <div class="hero-dots"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge"><i class="fa-solid fa-shield-halved"></i> Trusted by 50,000+ Patients</div>
+      <h1>Book Pathology Tests<br /><span class="gradient-text">at the Best Price</span></h1>
+      <p class="hero-sub">Compare prices from trusted pathology labs and get tested at the most affordable rates — right in your city. No hidden costs, no hassle.</p>
+      <div class="hero-actions">
+        <a href="#book" class="btn-primary large"><i class="fa-solid fa-calendar-check"></i> Request a Test</a>
+        <a href="#how-it-works" class="btn-ghost large"><i class="fa-solid fa-play"></i> How It Works</a>
+      </div>
+      <div class="hero-stats" id="heroStats">
+        <div class="stat-item">
+          <span class="stat-num" data-target="50000">0</span><span class="stat-unit">+</span>
+          <span class="stat-label">Patients Served</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="200">0</span><span class="stat-unit">+</span>
+          <span class="stat-label">Cities Covered</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="6">0</span><span class="stat-unit">+</span>
+          <span class="stat-label">Partner Labs</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="40">0</span><span class="stat-unit">%</span>
+          <span class="stat-label">Avg. Savings</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card glass-card float-anim">
+        <div class="hc-row"><i class="fa-solid fa-vial teal"></i><span>CBC Test</span><span class="badge-green">₹149</span></div>
+        <div class="hc-row"><i class="fa-solid fa-heart-pulse blue"></i><span>Lipid Profile</span><span class="badge-green">₹299</span></div>
+        <div class="hc-row"><i class="fa-solid fa-droplet teal"></i><span>HbA1c</span><span class="badge-green">₹249</span></div>
+        <div class="hc-divider"></div>
+        <div class="hc-saved"><i class="fa-solid fa-tag"></i> You save up to <strong>40%</strong> with PathoConnect</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PARTNER LABS SECTION ===== -->
+  <section id="labs" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag"><i class="fa-solid fa-handshake"></i> Partners</span>
+        <h2>Our Trusted <span class="gradient-text">Partner Labs</span></h2>
+        <p>We work with India's most reputed diagnostic chains to get you accurate results at the lowest price.</p>
+      </div>
+      <div class="labs-grid">
+        <!-- Lab Card -->
+        <div class="lab-card glass-card animate-on-scroll">
+          <div class="lab-icon" style="background:linear-gradient(135deg,#e74c3c22,#e74c3c44)"><i class="fa-solid fa-flask" style="color:#e74c3c"></i></div>
+          <div class="trust-badge"><i class="fa-solid fa-circle-check"></i> NABL Certified</div>
+          <h3>Dr. Lal PathLabs</h3>
+          <p>One of India's largest and most trusted diagnostic chains with 4,000+ collection points nationwide.</p>
+          <div class="lab-meta"><i class="fa-solid fa-location-dot"></i> Pan India</div>
+        </div>
+        <div class="lab-card glass-card animate-on-scroll">
+          <div class="lab-icon" style="background:linear-gradient(135deg,#2563eb22,#2563eb44)"><i class="fa-solid fa-microscope" style="color:#2563eb"></i></div>
+          <div class="trust-badge"><i class="fa-solid fa-circle-check"></i> ISO Certified</div>
+          <h3>SRL Diagnostics</h3>
+          <p>Ranked among India's top diagnostic providers with cutting-edge technology and a vast network of labs.</p>
+          <div class="lab-meta"><i class="fa-solid fa-location-dot"></i> Pan India</div>
+        </div>
+        <div class="lab-card glass-card animate-on-scroll">
+          <div class="lab-icon" style="background:linear-gradient(135deg,#0d9da022,#0d9da044)"><i class="fa-solid fa-stethoscope" style="color:#0d9da0"></i></div>
+          <div class="trust-badge"><i class="fa-solid fa-circle-check"></i> CAP Certified</div>
+          <h3>Thyrocare</h3>
+          <p>Specialised in preventive healthcare tests with 100,000+ tests processed daily and home collection.</p>
+          <div class="lab-meta"><i class="fa-solid fa-location-dot"></i> Pan India</div>
+        </div>
+        <div class="lab-card glass-card animate-on-scroll">
+          <div class="lab-icon" style="background:linear-gradient(135deg,#7c3aed22,#7c3aed44)"><i class="fa-solid fa-hospital" style="color:#7c3aed"></i></div>
+          <div class="trust-badge"><i class="fa-solid fa-circle-check"></i> NABL Certified</div>
+          <h3>Metropolis Healthcare</h3>
+          <p>A global diagnostics company operating in 19 countries with over 4,000 types of tests available.</p>
+          <div class="lab-meta"><i class="fa-solid fa-location-dot"></i> 20+ States</div>
+        </div>
+        <div class="lab-card glass-card animate-on-scroll">
+          <div class="lab-icon" style="background:linear-gradient(135deg,#f5921e22,#f5921e44)"><i class="fa-solid fa-dna" style="color:#f5921e"></i></div>
+          <div class="trust-badge"><i class="fa-solid fa-circle-check"></i> ISO Certified</div>
+          <h3>Redcliffe Labs</h3>
+          <p>India's fastest growing diagnostics brand offering over 3,500 tests with results in 24 hours.</p>
+          <div class="lab-meta"><i class="fa-solid fa-location-dot"></i> 200+ Cities</div>
+        </div>
+        <div class="lab-card glass-card animate-on-scroll">
+          <div class="lab-icon" style="background:linear-gradient(135deg,#10b98122,#10b98144)"><i class="fa-solid fa-heart-pulse" style="color:#10b981"></i></div>
+          <div class="trust-badge"><i class="fa-solid fa-circle-check"></i> NABL Certified</div>
+          <h3>Healthians</h3>
+          <p>Home-first diagnostics platform with doorstep sample collection available at thousands of pincodes.</p>
+          <div class="lab-meta"><i class="fa-solid fa-location-dot"></i> 450+ Cities</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOW IT WORKS ===== -->
+  <section id="how-it-works" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag"><i class="fa-solid fa-gears"></i> Process</span>
+        <h2>How It <span class="gradient-text">Works</span></h2>
+        <p>Getting your test done affordably is simple — just 4 easy steps.</p>
+      </div>
+      <div class="steps-timeline">
+        <div class="step-card animate-on-scroll">
+          <div class="step-num">01</div>
+          <div class="step-icon"><i class="fa-solid fa-pen-to-square"></i></div>
+          <h3>Fill the Request Form</h3>
+          <p>Enter your details, the test you need, and your city. Upload a prescription if available.</p>
+        </div>
+        <div class="step-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+        <div class="step-card animate-on-scroll">
+          <div class="step-num">02</div>
+          <div class="step-icon"><i class="fa-solid fa-phone-volume"></i></div>
+          <h3>Our Team Contacts You</h3>
+          <p>A PathoConnect health advisor calls or WhatsApps you within 2 hours to confirm your requirement.</p>
+        </div>
+        <div class="step-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+        <div class="step-card animate-on-scroll">
+          <div class="step-num">03</div>
+          <div class="step-icon"><i class="fa-solid fa-tags"></i></div>
+          <h3>We Find the Best Price</h3>
+          <p>We compare prices across our partner labs in your area and share the most affordable option.</p>
+        </div>
+        <div class="step-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+        <div class="step-card animate-on-scroll">
+          <div class="step-num">04</div>
+          <div class="step-icon"><i class="fa-solid fa-house-medical"></i></div>
+          <h3>Sample Collection / Lab Visit</h3>
+          <p>Get your sample collected at home or visit the nearest partner lab — whichever suits you best.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BOOKING FORM SECTION ===== -->
+  <section id="book" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag"><i class="fa-solid fa-calendar-plus"></i> Book Now</span>
+        <h2>Request a <span class="gradient-text">Pathology Test</span></h2>
+        <p>Fill in your details and our team will get back to you with the best available price.</p>
+      </div>
+      <div class="form-wrapper">
+        <div class="form-card glass-card">
+          <form id="bookingForm" novalidate>
+            <div class="form-grid">
+              <!-- Full Name -->
+              <div class="form-group">
+                <label for="fullName"><i class="fa-solid fa-user"></i> Full Name <span class="req">*</span></label>
+                <input type="text" id="fullName" name="fullName" placeholder="e.g. Ravi Kumar" autocomplete="name" />
+                <span class="form-error" id="err-fullName"></span>
+              </div>
+              <!-- Mobile -->
+              <div class="form-group">
+                <label for="mobile"><i class="fa-solid fa-mobile-screen"></i> Mobile Number <span class="req">*</span></label>
+                <input type="tel" id="mobile" name="mobile" placeholder="10-digit mobile number" autocomplete="tel" maxlength="10" />
+                <span class="form-error" id="err-mobile"></span>
+              </div>
+              <!-- Email -->
+              <div class="form-group">
+                <label for="email"><i class="fa-solid fa-envelope"></i> Email Address <span class="req">*</span></label>
+                <input type="email" id="email" name="email" placeholder="nawabutkarshvermaji@gmail.com" autocomplete="email" />
+                <span class="form-error" id="err-email"></span>
+              </div>
+              <!-- City -->
+              <div class="form-group">
+                <label for="city"><i class="fa-solid fa-city"></i> City <span class="req">*</span></label>
+                <input type="text" id="city" name="city" placeholder="Your city" autocomplete="address-level2" />
+                <span class="form-error" id="err-city"></span>
+              </div>
+              <!-- Test Required -->
+              <div class="form-group full-width">
+                <label for="testRequired"><i class="fa-solid fa-flask-vial"></i> Test Required <span class="req">*</span></label>
+                <input type="text" id="testRequired" name="testRequired" placeholder="e.g. CBC, Thyroid Profile, Vitamin D, etc." />
+                <span class="form-error" id="err-testRequired"></span>
+              </div>
+              <!-- Prescription Upload (UI only) -->
+              <div class="form-group full-width">
+                <label for="prescription"><i class="fa-solid fa-file-medical"></i> Upload Prescription <span class="optional">(Optional)</span></label>
+                <div class="file-drop" id="fileDrop">
+                  <i class="fa-solid fa-cloud-arrow-up"></i>
+                  <span>Drag & drop or <label for="prescription" class="file-link">browse file</label></span>
+                  <small>PDF, JPG, PNG — Max 5 MB</small>
+                  <input type="file" id="prescription" name="prescription" accept=".pdf,.jpg,.jpeg,.png" class="hidden-input" />
+                  <span id="fileNameDisplay" class="file-name-display"></span>
+                </div>
+              </div>
+              <!-- Notes -->
+              <div class="form-group full-width">
+                <label for="notes"><i class="fa-solid fa-note-sticky"></i> Additional Notes</label>
+                <textarea id="notes" name="notes" rows="3" placeholder="Any specific requirements, preferred time, or health conditions..."></textarea>
+              </div>
+            </div>
+            <button type="submit" class="btn-primary submit-btn" id="submitBtn">
+              <span id="btnText"><i class="fa-solid fa-paper-plane"></i> Submit Request</span>
+              <span id="btnLoader" class="hidden"><i class="fa-solid fa-spinner fa-spin"></i> Submitting…</span>
+            </button>
+          </form>
+        </div>
+
+        <!-- Admin demo panel -->
+        <div id="adminPanel" class="admin-panel hidden">
+          <h4><i class="fa-solid fa-envelope-open-text"></i> Generated Email Template <span class="admin-note">(Admin View — Demo)</span></h4>
+          <pre id="emailTemplate"></pre>
+          <button class="btn-copy" onclick="copyEmail()"><i class="fa-regular fa-copy"></i> Copy Email</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY CHOOSE US ===== -->
+  <section id="why-us" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag"><i class="fa-solid fa-star"></i> Benefits</span>
+        <h2>Why Choose <span class="gradient-text">PathoConnect</span></h2>
+        <p>Everything you need from a modern diagnostic service — in one place.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-card animate-on-scroll">
+          <div class="why-icon"><i class="fa-solid fa-scale-balanced"></i></div>
+          <h3>Best Price Comparison</h3>
+          <p>We compare rates from all partner labs so you never overpay for your tests.</p>
+        </div>
+        <div class="why-card animate-on-scroll">
+          <div class="why-icon"><i class="fa-solid fa-award"></i></div>
+          <h3>Trusted Labs Only</h3>
+          <p>Every partner lab is NABL / ISO certified to ensure accurate and reliable results.</p>
+        </div>
+        <div class="why-card animate-on-scroll">
+          <div class="why-icon"><i class="fa-solid fa-bolt"></i></div>
+          <h3>Fast Booking</h3>
+          <p>Submit a request and our team responds within 2 hours on any working day.</p>
+        </div>
+        <div class="why-card animate-on-scroll">
+          <div class="why-icon"><i class="fa-solid fa-house-medical-circle-check"></i></div>
+          <h3>Home Sample Collection</h3>
+          <p>Get your sample collected from the comfort of home — available in 450+ cities.</p>
+        </div>
+        <div class="why-card animate-on-scroll">
+          <div class="why-icon"><i class="fa-solid fa-headset"></i></div>
+          <h3>Expert Support</h3>
+          <p>Dedicated health advisors help you choose the right test and guide you through the process.</p>
+        </div>
+        <div class="why-card animate-on-scroll">
+          <div class="why-icon"><i class="fa-solid fa-lock"></i></div>
+          <h3>Secure Data Handling</h3>
+          <p>Your personal and health information is encrypted and never shared without your consent.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section id="testimonials" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag"><i class="fa-solid fa-comments"></i> Testimonials</span>
+        <h2>What Our <span class="gradient-text">Patients Say</span></h2>
+        <p>Real experiences from people who trusted PathoConnect for their diagnostics.</p>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testi-card glass-card animate-on-scroll">
+          <div class="testi-quote"><i class="fa-solid fa-quote-left"></i></div>
+          <p>"PathoConnect saved me almost ₹800 on my annual health checkup. The team called within an hour and arranged everything. Super smooth experience!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:linear-gradient(135deg,#2563eb,#0d9da0)">P</div>
+            <div>
+              <strong>Priya Sharma</strong>
+              <span>Lucknow, UP</span>
+            </div>
+            <div class="testi-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          </div>
+        </div>
+        <div class="testi-card glass-card animate-on-scroll">
+          <div class="testi-quote"><i class="fa-solid fa-quote-left"></i></div>
+          <p>"I needed a Thyroid panel urgently. PathoConnect compared 3 labs and found Thyrocare at nearly half the MRP. Home collection was scheduled for the next morning. Highly recommended!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:linear-gradient(135deg,#7c3aed,#2563eb)">R</div>
+            <div>
+              <strong>Rahul Verma</strong>
+              <span>Delhi, NCR</span>
+            </div>
+            <div class="testi-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          </div>
+        </div>
+        <div class="testi-card glass-card animate-on-scroll">
+          <div class="testi-quote"><i class="fa-solid fa-quote-left"></i></div>
+          <p>"Booking tests for my elderly mother was always stressful. PathoConnect made it effortless. The advisor was patient, explained everything clearly, and got the best price for us."</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:linear-gradient(135deg,#10b981,#0d9da0)">A</div>
+            <div>
+              <strong>Anita Joshi</strong>
+              <span>Mumbai, MH</span>
+            </div>
+            <div class="testi-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ SECTION ===== -->
+  <section id="faq" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag"><i class="fa-solid fa-circle-question"></i> FAQ</span>
+        <h2>Frequently Asked <span class="gradient-text">Questions</span></h2>
+        <p>Have questions? We've got answers.</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item animate-on-scroll">
+          <button class="faq-question" aria-expanded="false">
+            <span><i class="fa-solid fa-circle-info faq-ico"></i> How does the service work?</span>
+            <i class="fa-solid fa-plus faq-arrow"></i>
+          </button>
+          <div class="faq-answer">
+            <p>You fill our short request form with your details and the test you need. Our team reviews your request and contacts you within 2 hours. We then compare prices from our partner labs in your city and share the best available option. You can choose home collection or walk-in at the lab.</p>
+          </div>
+        </div>
+        <div class="faq-item animate-on-scroll">
+          <button class="faq-question" aria-expanded="false">
+            <span><i class="fa-solid fa-circle-info faq-ico"></i> Do you charge any extra fees?</span>
+            <i class="fa-solid fa-plus faq-arrow"></i>
+          </button>
+          <div class="faq-answer">
+            <p>No, PathoConnect does not charge any service fee from patients. You pay only the lab price, which we negotiate to be the lowest possible. Our revenue comes from our partnerships with the labs, not from you.</p>
+          </div>
+        </div>
+        <div class="faq-item animate-on-scroll">
+          <button class="faq-question" aria-expanded="false">
+            <span><i class="fa-solid fa-circle-info faq-ico"></i> Can I book home sample collection?</span>
+            <i class="fa-solid fa-plus faq-arrow"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Yes! Home sample collection is available through most of our partner labs including Thyrocare, Healthians, Redcliffe Labs, and Dr. Lal PathLabs. It is currently available in 450+ cities across India. Just let our team know when they contact you.</p>
+          </div>
+        </div>
+        <div class="faq-item animate-on-scroll">
+          <button class="faq-question" aria-expanded="false">
+            <span><i class="fa-solid fa-circle-info faq-ico"></i> Which labs are available in my city?</span>
+            <i class="fa-solid fa-plus faq-arrow"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Availability varies by city. We partner with Dr. Lal PathLabs, SRL Diagnostics, Thyrocare, Metropolis Healthcare, Redcliffe Labs, and Healthians — all of which have wide pan-India presence. When our team contacts you, they'll confirm which labs are available in your specific city or area.</p>
+          </div>
+        </div>
+        <div class="faq-item animate-on-scroll">
+          <button class="faq-question" aria-expanded="false">
+            <span><i class="fa-solid fa-circle-info faq-ico"></i> How soon will I be contacted?</span>
+            <i class="fa-solid fa-plus faq-arrow"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Our team responds within 2 business hours on weekdays (9 AM – 7 PM). For requests submitted on weekends or after hours, we'll reach out the next morning. Urgent requests can be flagged in the Additional Notes field.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag"><i class="fa-solid fa-phone"></i> Contact</span>
+        <h2>Get in <span class="gradient-text">Touch</span></h2>
+        <p>Reach out to us through any of the channels below — we're here to help.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card glass-card animate-on-scroll">
+          <div class="contact-icon"><i class="fa-solid fa-phone-flip"></i></div>
+          <h3>Phone</h3>
+          <p>Mon–Sat, 9 AM – 7 PM</p>
+          <a href="tel:+918382843569" class="contact-link">+91 83828 43569</a>
+        </div>
+        <div class="contact-card glass-card animate-on-scroll">
+          <div class="contact-icon teal-icon"><i class="fa-solid fa-envelope"></i></div>
+          <h3>Email</h3>
+          <p>We reply within 4 hours</p>
+          <a href="mailto:nawabutkarshvermaji@gmail.com" class="contact-link">nawabutkarshvermaji@gmail.com</a>
+        </div>
+        <div class="contact-card glass-card animate-on-scroll wa-card">
+          <div class="contact-icon wa-icon"><i class="fa-brands fa-whatsapp"></i></div>
+          <h3>WhatsApp</h3>
+          <p>Chat with our health advisor</p>
+          <a href="https://wa.me/918382843569" target="_blank" rel="noopener" class="btn-whatsapp"><i class="fa-brands fa-whatsapp"></i> Open WhatsApp</a>
+        </div>
+        <div class="contact-card glass-card animate-on-scroll">
+          <div class="contact-icon purple-icon"><i class="fa-solid fa-location-dot"></i></div>
+          <h3>Address</h3>
+          <p>Head Office</p>
+          <span class="contact-link">123, Health Hub, Gomti Nagar, Lucknow – 226010</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="#hero" class="nav-logo footer-logo">
+          <span class="logo-icon"><i class="fa-solid fa-flask-vial"></i></span>
+          <span>Patho<strong>Connect</strong></span>
+        </a>
+        <p>Connecting patients to affordable, trusted pathology labs across India. Your health deserves the best price.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter/X"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://wa.me/918382843569" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-links-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#labs">Partner Labs</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#book">Book a Test</a></li>
+          <li><a href="#why-us">Why Us</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-col">
+        <h4>Popular Tests</h4>
+        <ul>
+          <li><a href="#book">Complete Blood Count</a></li>
+          <li><a href="#book">Thyroid Profile (T3/T4/TSH)</a></li>
+          <li><a href="#book">Lipid Profile</a></li>
+          <li><a href="#book">HbA1c (Diabetes)</a></li>
+          <li><a href="#book">Vitamin D &amp; B12</a></li>
+          <li><a href="#book">Full Body Checkup</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-col">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms &amp; Conditions</a></li>
+          <li><a href="#">Refund Policy</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> PathoConnect. All rights reserved.</span>
+      <span>Made with <i class="fa-solid fa-heart" style="color:#e74c3c"></i> for healthier India</span>
+    </div>
+  </footer>
+
+  <!-- ===== SUCCESS MODAL ===== -->
+  <div id="successModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <div class="modal-icon"><i class="fa-solid fa-circle-check"></i></div>
+      <h2 id="modalTitle">Request Received!</h2>
+      <p>Thank you, <strong id="modalName"></strong>! Your test request has been submitted successfully.<br />Our team will contact you on <strong id="modalPhone"></strong> shortly.</p>
+      <div class="modal-detail">
+        <span><i class="fa-solid fa-vial"></i> <span id="modalTest"></span></span>
+        <span><i class="fa-solid fa-city"></i> <span id="modalCity"></span></span>
+      </div>
+      <button class="btn-primary" onclick="closeModal()">Done <i class="fa-solid fa-check"></i></button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
